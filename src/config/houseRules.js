@@ -40,6 +40,18 @@ export const HOUSE_RULES = [
     date: "June 27, 2026",
     rule: "You can buy a look at your opponent’s cards after folding for 200 chips per card. (opponent chooses which card to show if 1)",
   },
+  {
+    author: "Trevor",
+    eliminatedPlayer: "Alex",
+    date: "September 19, 2026",
+    rule: "Don't use the dollar value of the chips, only the chip value.",
+  },
+  {
+    author: "Trevor",
+    eliminatedPlayer: "Fiona",
+    date: "September 19, 2026",
+    rule: "The floor is lava. If you knock any of your chips onto the floor, they go into the quad pot.",
+  },
   // {
   //   author: "Trevor",
   //   eliminatedPlayer: "Mark",

@@ -29,6 +29,18 @@ export const TRANSACTIONS = [
   { name: 'Fiona',   type: 'payout', amount: 13.70, date: '2026-06-27' },
   { name: 'Issac',   type: 'payout', amount: 0.00,  date: '2026-06-27' },
 
+  { name: 'Trevor',  type: 'buyin',  amount: 20.00, date: '2026-09-19' },
+  { name: 'Fiona',   type: 'buyin',  amount: 20.00, date: '2026-09-19' },
+  { name: 'Cole',    type: 'buyin',  amount: 20.00, date: '2026-09-19' },
+  { name: 'Alex',    type: 'buyin',  amount: 20.00, date: '2026-09-19' },
+  { name: 'Alex',    type: 'buyin',  amount: 20.00, date: '2026-09-19' },
+  { name: 'Dawson',  type: 'buyin',  amount: 20.00, date: '2026-09-19' },
+  { name: 'Trevor',  type: 'payout', amount: 20.50, date: '2026-09-19' },
+  { name: 'Cole',    type: 'payout', amount: 49.40, date: '2026-09-19' },
+  { name: 'Fiona',   type: 'payout', amount: 2.60,  date: '2026-09-19' },
+  { name: 'Dawson',  type: 'payout', amount: 16.20, date: '2026-09-19' },
+  { name: 'Alex',    type: 'payout', amount: 22.60, date: '2026-09-19' },
+
   // 2026-05-22 transactions
   // { name: 'Trevor',  type: 'buyin',  amount: 20.00, date: '2026-05-23' },
   // { name: 'Eric',    type: 'buyin',  amount: 20.00, date: '2026-05-23' },
