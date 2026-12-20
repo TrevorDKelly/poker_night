@@ -36,7 +36,7 @@ export const HOUSE_RULES = [
   },
   {
     author: "Fiona",
-    eliminatedPlayer: "Issac",
+    eliminatedPlayer: "Isaac",
     date: "June 27, 2026",
     rule: "You can buy a look at your opponent’s cards after folding for 200 chips per card. (opponent chooses which card to show if 1)",
   },
@@ -48,9 +48,33 @@ export const HOUSE_RULES = [
   },
   {
     author: "Trevor",
-    eliminatedPlayer: "Fiona",
-    date: "September 19, 2026",
-    rule: "The floor is lava. If you knock any of your chips onto the floor, they go into the quad pot.",
+    eliminatedPlayer: "Isaac",
+    date: "December 19, 2026",
+    rule: "Minigame dealer can choose to swap seats with any player at the table. Dealer chip moves with them.",
+  },
+  {
+    author: "Trevor",
+    eliminatedPlayer: "Cole",
+    date: "December 19, 2026",
+    rule: null,
+  },
+  {
+    author: "Trevor",
+    eliminatedPlayer: "Mark",
+    date: "December 19, 2026",
+    rule: null,
+  },
+  {
+    author: "Fiona",
+    eliminatedPlayer: "Isaac",
+    date: "December 19, 2026",
+    rule: null,
+  },
+  {
+    author: "Dawson",
+    eliminatedPlayer: "Mark",
+    date: "December 19, 2026",
+    rule: null,
   },
   // {
   //   author: "Trevor",

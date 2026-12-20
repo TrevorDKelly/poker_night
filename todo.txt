@@ -9,6 +9,8 @@ stats
   attendance
     most attendances
     most in a row
+  craziest night
+    total KOs, quad pot hit, $ on table, most $ in quad pot
 
 Scheduling
   rallly - free with embedding?
