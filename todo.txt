@@ -2,6 +2,10 @@ stats
   positive nights
   positive nights in a row
   average finishing position
+  rebuys
+    total
+    most in a night
+    total KOs - include no payout and no rebuys
   attendance
     most attendances
     most in a row
